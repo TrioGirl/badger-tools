@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>badger tools</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>badger tools!</h1>
+        <br>
+
+        <div class="abl">
+            <h2><u>abl "make a list" -> list of badge ids</u></h2>
+            <p><i>if you want a list of ids instead of a list of roblox badge links, use this</i></p>
+            <textarea id="ablin" rows="4" cols="70" placeholder="paste your list here, 'https://www.roblox.com/badges/14417332/' etc"></textarea>
+            <br>
+            <textarea id="ablprefix" rows="2" cols="70" placeholder="write an optional prefix to each id here, e.g. ':badge all '..."></textarea>
+            <br>
+            <button onclick="listToBadgeIds()">convert</button>
+            <br><br>
+            <textarea id="ablout" rows="4" cols="70" readonly></textarea>
+            <br>
+            <button id="ablcopy" onclick="copyBadgeIds()">copy?</button>
+            <br><br>
+        </div>
+
+        <br><br>
+
+        <div class="bookmarklets">
+            <h2><u>bookmarklets</u></h2>
+            <p><i>these are bookmarks which modify your url instead of going to a set place. in this case, they make it very easy to quickly switch from roblox to robadges and vice versa</i></p>
+            <br>
+
+            <h3>roblox -> robadges bookmarklet</h3>
+            <p>
+                drag this link to your bookmark tab:
+                <br>
+                <a href="javascript:location.assign(`https://robadges.com/${location.pathname.split('/',3).join('/')}`)">Roblox -> RoBadges</a>
+                <br>
+                click it while on a roblox game or roblox badge, it'll take you to the corresponding robadges page
+            </p>
+
+            <br>
+
+            <h3>robadges direct game launch bookmarklet</h3>
+            <p>
+                drag this link to your bookmark tab:
+                <br>
+                <a href="javascript:location.assign(`https://www.roblox.com/games/start?placeId=${location.pathname.split('/')[2]}`)">RoBadges Game Launch</a>
+                <br>
+                click it while on a robadges game page, it'll launch the corresponding roblox game
+            </p>
+        </div>
+
+        <br><br>
+
+        <script src="script.js"></script>
+    </body>
+</html>

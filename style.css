@@ -1,0 +1,35 @@
+body {
+    background-color: #000000;
+    color: #ffd000;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    margin: auto;
+    text-align: center;
+}
+
+textarea {
+    background-color: #000000;
+    color: #ffd000;
+    font-family: 'Trebuchet MS', sans-serif;
+    border: 1px solid #ffffff;
+}
+
+button {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+a {
+    color: #ffffff;
+}
+
+.abl, .bookmarklets {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+    border-radius: 40px;
+    border: 3px dotted #ffd000;
+}
+
+#ablout {
+    white-space: pre-wrap;
+}
