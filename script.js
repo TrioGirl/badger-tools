@@ -9,7 +9,7 @@ const ablCopyButton = document.getElementById("ablcopy")
 function listToBadgeIds() {
     let list = ablIn.value
     let pref = ablPrefix.value
-    ablOut.innerHTML = list.replace(/https:\/\/www.roblox.com\/badges\/(\d+)\//g,`${pref}$1`)
+    ablOut.innerHTML = list.replace(/https:\/\/www.roblox.com\/badges\/(\d+)\/.*/g,`${pref}$1`)
 }
 
 async function copyBadgeIds() {
